@@ -1,0 +1,23 @@
+.card {
+  position: relative;
+  width: 350px;
+  height: 200px;
+  padding: 20px;
+  border: 1px solid #000000;
+}
+
+.card-close_btn {
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  font-size: 20px;
+}
+.close_btn-img {
+  display: block;
+  width: 15px;
+  height: 22px;
+}
+
+.card-text {
+  text-align: left;
+}

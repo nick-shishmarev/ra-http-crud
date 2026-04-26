@@ -1,0 +1,36 @@
+.form-header {
+  padding: 20px 0 20px;
+  text-align: left;
+  font-size: 20px;
+}
+
+.form-card {
+  position: relative;
+  width: 400px;
+  height: 200px;
+  padding: 10px;
+  border: 1px solid #000000;
+}
+
+.form-input_text {
+  position: relative;
+  width: 300px;
+}
+
+.form-input_btn {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+}
+
+.textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: inherit;
+}
+
+.go_btn {
+  display: block;
+  width: 18px;
+  height: 20px;
+}

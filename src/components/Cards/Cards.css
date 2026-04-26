@@ -1,0 +1,61 @@
+.cards-container {
+  padding: 30px;
+  border: 1px solid #888888;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.cards-head {
+  padding: 20px 0 40px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.cards-title {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.cards-renew {
+ padding: 0;
+}
+
+.renew-btn_img {
+  width: 24px;
+}
+
+.cards-box {
+  padding-bottom: 30px;
+  width: 100%;
+  min-height: 300px;
+  display: flex;
+  flex-wrap: wrap;
+  gap:30px;
+}
+
+.circle_btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #000000;
+  border-radius: 50%;
+  background: #ffffff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.error {
+  width: 300px;
+  padding: 2px 10px;
+  color: #cc0000;
+  font-weight: bold;
+}
+
+.message {
+  width: 300px;
+  padding: 2px 10px;
+  color: #000000;
+  font-weight: bold;
+}
